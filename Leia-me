@@ -1,0 +1,20 @@
+Requisitos
+
+Criar três módulos próprios:
+• conversor.js -> Funções para converter BRL para USD e EUR (valores
+fixos de câmbio definidos no código).
+• mensagens.js -> Funções que retornam mensagens prontas para o
+usuário (ex.: “Digite o valor em reais:”).
+• app.js -> Controla o fluxo da aplicação, importando os outros módulos.
+Usar o módulo interno readline para:
+• Perguntar ao usuário qual valor deseja converter.
+• Perguntar se deseja converter para USD ou EUR.
+• Exibir o resultado da conversão.
+Utilizar corretamente require e module.exports.
+Encerrar a aplicação quando o usuário digitar "sair".
+
+Fluxo esperado no terminal
+
+Digite o valor em reais: 100
+Converter para (USD/EUR): USD
+Resultado: R$100.00 = $19.74 USD
